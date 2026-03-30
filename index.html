@@ -1,0 +1,100 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Play Together</title>
+    <!-- Font đẹp -->
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+        body::before {
+            content: "";
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: url("images/anh7.jpg") no-repeat center;
+            background-size: cover;
+            filter: blur(6px);
+            z-index: -1;
+        }
+        .container {
+            display: flex;
+            height: 100vh;
+            align-items: center;
+            justify-content: space-around;
+        }
+        .left {
+            width: 40%;
+            color: white;
+        }
+
+        .left h1 {
+            font-family: 'Luckiest Guy', cursive;
+            font-size: 65px;
+            color: #FFD700;
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.7);
+            margin-bottom: 20px;
+        }
+
+        .left p {
+            font-size: 18px;
+            line-height: 1.6;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+        }
+        .right {
+            background: rgba(255,255,255,0.9);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            width: 250px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        .right h2 {
+            margin-bottom: 20px;
+        }
+        button {
+            width: 200px;
+            padding: 12px;
+            margin: 10px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+        .login {
+            background: #4CAF50;
+            color: white;
+        }
+        .register {
+            background: orange;
+            color: white;
+        }
+        button:hover {
+            opacity: 0.85;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="left">
+        <h1>Play Together</h1>
+        <p>
+            Play Together là một tựa game thế giới mở đầy thú vị, nơi bạn có thể khám phá,
+            kết bạn và tham gia nhiều hoạt động như câu cá, trang trí nhà và tham gia sự kiện.
+        </p>
+    </div>
+    <div class="right">
+        <h2>Chào mừng bạn</h2>
+        <button class="login" onclick="location.href='login.html'">
+            Đăng nhập
+        </button>
+        <br>
+        <button class="register" onclick="location.href='dangki.html'">
+            Đăng ký
+        </button>
+    </div>
+</div>
+</body>
+</html>
